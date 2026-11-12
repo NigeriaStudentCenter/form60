@@ -1,0 +1,15 @@
+{
+  "name": "form60",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node tests/plan.cjs && node --test tests/*.test.mjs",
+    "dev": "node scripts/dev.mjs"
+  },
+  "dependencies": {
+    "@heygen/liveavatar-web-sdk": "0.0.19",
+    "@mediapipe/tasks-vision": "1.1.1",
+    "esbuild": "0.25.12"
+  }
+}

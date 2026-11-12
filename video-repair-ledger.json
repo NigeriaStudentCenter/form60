@@ -1,0 +1,83 @@
+{
+  "date": "2026-10-30",
+  "avatar_id": "6b9b1db6b45e4942903e93ed0316590d",
+  "jobs": [
+    {
+      "key": "wall",
+      "id": "2623ca1b153f4aff82af4aab1574e99b",
+      "review": "sampled_frames_pass"
+    },
+    {
+      "key": "incline",
+      "id": "9b5d3d9a94514df59c72d85a04f3586a",
+      "review": "needs_correction"
+    },
+    {
+      "key": "sit",
+      "id": "ef4d3e41fbab4530926512ff7dc314f4",
+      "review": "needs_correction"
+    },
+    {
+      "key": "bird",
+      "id": "02803285c0144764ba11623908bb7e5c",
+      "review": "needs_correction"
+    },
+    {
+      "key": "dead",
+      "id": "765d8286fbe74ab38ffe68b02f4a3d69",
+      "review": "sampled_frames_pass",
+      "url": "https://resource2.heygen.ai/videos/e46ef484830f487c903a0ced3ace173e/e46ef484830f487c903a0ced3ace173e/01a18c03-6638-7d82-b24c-fba4e7822851.mp4"
+    },
+    {
+      "key": "calf",
+      "id": "f914a81151344c388d34f219c60e18f0",
+      "review": "needs_correction",
+      "url": "https://resource2.heygen.ai/videos/e46ef484830f487c903a0ced3ace173e/e46ef484830f487c903a0ced3ace173e/01a18c03-91a4-7030-880d-d9b5a6b5b41e.mp4"
+    },
+    {
+      "key": "w",
+      "id": "4292dd23bb524b62b32e6e50fd9ec9f5",
+      "review": "sampled_frames_pass",
+      "url": "https://resource2.heygen.ai/videos/e46ef484830f487c903a0ced3ace173e/e46ef484830f487c903a0ced3ace173e/01a18c03-b822-76ef-a6bf-040b7a38f957.mp4"
+    },
+    {
+      "key": "kneePush",
+      "id": "53ff59db68154ed68d83e1973accc413",
+      "review": "needs_correction",
+      "url": "https://resource2.heygen.ai/videos/e46ef484830f487c903a0ced3ace173e/e46ef484830f487c903a0ced3ace173e/01a18c03-e377-7e7c-9d88-05cef45661c0.mp4"
+    },
+    {
+      "key": "sidePlank",
+      "id": "72d12c3cd7234e36ab53587b76291ab0",
+      "review": "needs_correction",
+      "url": "https://resource2.heygen.ai/videos/e46ef484830f487c903a0ced3ace173e/e46ef484830f487c903a0ced3ace173e/01a18c04-1629-7ce3-96dc-005404752eb9.mp4"
+    },
+    {
+      "key": "deadBug",
+      "id": "8a3c41554b7242c9b8b27b045d440580",
+      "review": "needs_correction",
+      "url": "https://resource2.heygen.ai/videos/e46ef484830f487c903a0ced3ace173e/e46ef484830f487c903a0ced3ace173e/01a18c04-3ceb-7371-ad86-5cb0f04fa9a0.mp4"
+    },
+    {
+      "key": "split",
+      "id": "1110a2d8ce814f36b1de9bde0eb3610e",
+      "review": "needs_correction",
+      "url": "https://resource2.heygen.ai/videos/e46ef484830f487c903a0ced3ace173e/e46ef484830f487c903a0ced3ace173e/01a18c04-5c16-7f01-96d9-168bfc6e1504.mp4"
+    }
+  ],
+  "commonPrompt": "Create a silent exercise preview, 15 seconds, one continuous fixed wide shot, full body including head hands and feet always inside frame. The reference image defines ONLY Omo's identity and face; show exactly one person with two arms and two legs. Plain cream exercise room, dark green fitted exercise shirt and charcoal trousers, soft even lighting. No mirrors, split screens, ghost images, extra bodies, text, narration, cuts or camera movement. Show ONE slow controlled repetition, then remain still. ",
+  "prompts": {
+    "wall": "Side view. Stand close to a solid wall, both heels flat, feet in fixed positions. Hands on wall slightly wider than shoulders at chest height. Start with elbows straight and head hips heels aligned. Over 4 seconds bend elbows backwards and bring chest a short distance towards wall while body stays straight. Over 4 seconds press away to original position. Hands and feet remain fixed, heels stay down throughout. No stepping.",
+    "incline": "Side view of one high incline push-up against a permanently fixed waist-high exercise rail. Both hands remain gripping rail, both feet flat fixed on floor. Long straight head-hip-heel line. Slowly bend elbows to bring chest towards rail, then straighten elbows to return. No steps, sliding feet or hip folding.",
+    "sit": "Side view, one controlled sit-to-stand. A sturdy chair with its back firmly against a wall. Entire standing person fits frame with headroom. Start sitting, feet flat hip width slightly behind knees, hands lightly on thighs. Lean torso forward slightly, press feet to stand, then sit back slowly on the same chair. Chair and feet remain fixed.",
+    "bird": "Three-quarter side view, ONE bird-dog repetition on mat. Start on hands and knees with hands under shoulders and knees under hips. Simultaneously extend LEFT arm forward and RIGHT leg back, both just to torso height. Hold 3 seconds with trunk steady. Simultaneously return left hand and right knee to starting spots. Right hand and left knee remain planted. Only this one opposite-limb pair, no side switch.",
+    "dead": "Side view, one heel slide. One person lying on back on mat, both knees bent and both feet on mat, arms resting beside body. Slowly slide LEFT heel away along mat until left leg almost straight, keeping heel touching mat. Slide same heel back to start. Right foot stays fixed, right knee stays bent. Head shoulders and pelvis remain on mat. Exactly one body, no overlay of positions.",
+    "calf": "Full-body side view, one supported calf raise. Stand tall with hands resting lightly on fixed wall rail, both feet hip width. Keep knees straight but relaxed and their angle unchanged. Slowly lift both heels while forefeet remain planted, pause 2 seconds, slowly lower heels. No knee bends, hopping or bouncing.",
+    "w": "Front three-quarter view, one standing W squeeze. Start standing tall feet fixed, elbows bent about 90 degrees, upper arms angled down and out to make comfortable W, hands near shoulder height. Keep this W shape throughout. Gently draw shoulder blades back a small distance, hold 3 seconds, relax to initial W. Arms do not drop to hips, elbows remain bent, shoulders do not shrug.",
+    "kneePush": "Side view, one bent-knee push-up on mat. Hands slightly wider than shoulders, knees cushioned on mat behind hips, a straight diagonal line from head through shoulders and hips to knees. Keep that line unchanged. Bend elbows backwards slowly to lower chest a small distance; straighten arms to return. Knees and hands stay fixed; do not sit back, fold hips or bring knees under hips.",
+    "sidePlank": "Full-body front-oblique view, one bent-knee side-plank hold on mat. Lie on LEFT side, left elbow directly below shoulder, both knees bent and stacked, both shins stacked behind. Right hand rests on right hip. Lift hips gently until head trunk thighs align, hold 4 seconds, lower hips. Both knees stay stacked and grounded; top foot never plants separately. Exactly two legs, no leg switching.",
+    "deadBug": "High three-quarter side view, one dead-bug repetition on mat. One person lying on back, both arms vertical, hips and knees bent about right angles with feet lifted. Slowly reach LEFT arm overhead and RIGHT leg diagonally away while opposite arm remains vertical and opposite hip and knee remain bent. Use short range with steady trunk; return the same limbs to start together. No side switch. Exactly one body with two arms two legs, no overlays or duplicate poses.",
+    "split": "Full-body side-oblique view, one shallow supported split squat. One hand holds fixed wall rail throughout. Front foot flat, rear foot behind and slightly to side with rear heel lifted and rear toes planted. Keep both feet at exactly these positions throughout. Slowly bend both knees a short distance, then straighten to starting stance. Torso stays steady. Rear foot does not step or slide; no stance switch."
+  },
+  "status": "All eleven replacement clips screened at one frame per second. Wall, heel slide and standing W available provisionally. Eight remain withheld. No professional technique validation."
+}

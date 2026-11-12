@@ -1,0 +1,57 @@
+{
+  "date": "2026-10-30",
+  "duration": 6,
+  "prompts": {
+    "incline": "Side view of ONE slow incline push-up using a solid built-in waist-high kitchen counter attached to wall, never a portable rail. Start arms straight, hands flat on counter, feet planted on floor, straight head-hip-heel line. Bend elbows slightly for two seconds then press back for two seconds. Hands and feet remain at identical fixed points throughout.",
+    "sit": "Distant wide side view: entire standing height fits inside CENTRAL HALF of picture, with one metre of visible space above head. Sturdy chair back pressed against wall. Begin sitting, feet flat fixed, hands on thighs. Stand up once smoothly then sit down slowly. Keep the entire head and feet visible throughout. Camera remains far away.",
+    "bird": "Side-oblique view on mat. Start on hands and knees. One smooth bird dog: RIGHT hand and LEFT knee remain planted; extend LEFT arm and RIGHT leg TOGETHER to torso height over two seconds, then return both TOGETHER over two seconds. Perform exactly once, no additional leg-only motions.",
+    "calf": "Side view, facing the wall for the ENTIRE clip, both hands on a fixed chest-height wall rail in front of body. Stand tall knees straight relaxed. Raise both heels slowly over two seconds, lower over two seconds. Forefeet remain planted, knees do not bend. Do not turn around.",
+    "kneePush": "Side view of ONE knee push-up. Start with knees on padded mat well BEHIND hips, hips extended, shoulders hips and knees in ONE STRAIGHT DIAGONAL LINE, hands under shoulders. Keep that straight line throughout a small elbow bend down over two seconds and press back over two seconds. No hip folding, no all-fours pose.",
+    "sidePlank": "Front-oblique view of ONE forearm-supported bent-knee side plank. LEFT FOREARM lies FLAT on mat, elbow directly below shoulder, elbow remains bent 90 degrees for entire clip. Both knees bent and stacked together, shins stacked behind. Right hand on hip. Raise hips gently, hold two seconds, lower. Never straighten supporting elbow or plant upper foot separately.",
+    "deadBug": "High oblique side view. ONE dead bug. Lie on back, both arms pointing vertically upward, hips and knees bent 90 degrees. RIGHT ARM and LEFT LEG remain absolutely still in that start position. LEFT ARM reaches overhead while RIGHT LEG extends forward together over two seconds, then both return together over two seconds. Exactly one repetition, no alternation, one body with two arms and two legs.",
+    "split": "Side view, upright torso, one hand lightly holds fixed wall rail. Comfortable short split stance, front foot flat, rear heel lifted and rear toes fixed. One SHALLOW split squat: bend both knees slightly over two seconds then rise over two seconds. Both feet glued to same spots; torso stays upright, back knee never approaches floor. No stepping or stance change."
+  },
+  "jobs": [
+    {
+      "key": "incline",
+      "id": "06cf526f796a45be95355f3c892f6bc9",
+      "review": "needs_correction"
+    },
+    {
+      "key": "sit",
+      "id": "a76435996966401b9ca4b9fc74322273",
+      "review": "needs_correction"
+    },
+    {
+      "key": "bird",
+      "id": "45f69e49b2b048bfa65a67f6254eab68",
+      "review": "needs_correction"
+    },
+    {
+      "key": "calf",
+      "id": "d12a577d80474ad586d92f9fabeee569",
+      "review": "needs_correction"
+    },
+    {
+      "key": "kneePush",
+      "id": "9f7a74d2cfab4a768088fcb5e92841af",
+      "review": "needs_correction"
+    },
+    {
+      "key": "sidePlank",
+      "id": "dd15729b79bd4958b2193ed8ee5c7cf2",
+      "review": "sampled_frames_pass"
+    },
+    {
+      "key": "deadBug",
+      "id": "ddee8b4937aa4f8da7ea5be8cd785fdf",
+      "review": "needs_correction"
+    },
+    {
+      "key": "split",
+      "id": "6e296aad26b54a7b85d151b16dcda2a2",
+      "review": "needs_correction"
+    }
+  ],
+  "status": "All eight completed and screened at two frames per second. Side plank published provisionally; seven remain withheld."
+}
