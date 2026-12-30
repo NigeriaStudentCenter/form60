@@ -1,5 +1,7 @@
-# FORM / 60
-Mobile-first bodyweight training web app with two pathways: FORM60 Youth (13–17, with a parent or guardian) and FORM60 Young Adults (18 and over).
+# StrongStart
+A 60-day bodyweight training programme by the British School of Outdoor Education. Planned address: https://strongstart.bsoedu.org . Earlier name: FORM60 (saved-data keys and this repository keep the old name so existing progress still opens).
+
+Mobile-first bodyweight training web app with two pathways: StrongStart Youth (13–17, with a parent or guardian) and StrongStart Young Adults (18 and over).
 
 ## Version 2 (30 December 2026)
 - Start check: age group, guardian agreement for under-18s, readiness questions, beginner or intermediate level. Under-13s cannot start.
