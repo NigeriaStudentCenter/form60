@@ -11,3 +11,18 @@
 .movement-detail{align-items:start}.movement-detail .demo-stage{min-height:0}.movement-detail .demo-stage .notice{margin-top:0}
 
 .omo-inline video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--ink);border-radius:12px}.phase-activity{margin:24px 0}.phase-activity textarea{display:block;width:100%;box-sizing:border-box;font:inherit;padding:12px;border:1px solid var(--line);border-radius:10px}.workout-movement{margin-bottom:20px}.workout-movement summary{padding:12px 0;cursor:pointer}.omo-inline .small{margin-top:12px}
+
+/* Youth pathway, planner, milestones, school view */
+input[type=text],input[type=password]{background:white;border:1px solid #abb9ad;border-radius:9px;padding:12px;width:100%;color:var(--ink);font-size:16px}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}label.btn:focus-within,label:has(+.visually-hidden:focus-visible){outline:3px solid #cf5b34;outline-offset:4px}
+#start-check h2{font-size:1.35rem;margin-top:32px}#start-check h2:first-child{margin-top:0}#start-check .check{margin:8px 0}
+.planner{margin:0 0 28px}.journey{margin:0 0 28px}.journey progress{height:12px}
+.omo-frame{aspect-ratio:16/9;background:var(--ink);border-radius:12px;overflow:hidden;margin:14px 0}.omo-frame iframe{width:100%;height:100%;border:0;display:block}.omo-load{width:100%;height:100%;border-radius:12px;flex-direction:column;background:radial-gradient(ellipse at 50% 20%,#45615b,#142a30 80%)}.omo-load small{font-weight:400;color:#d4dfd8}.omo-play{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--orange);color:var(--ink);padding-left:4px}
+.badges{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.badges li{margin:0;padding:14px;border:1px solid var(--line);border-radius:12px}.badges li.earned{background:var(--green)}.badges b,.badges span{display:block}.badges span{font-size:.85rem;color:#4f5c5b}
+.camera-summary{padding:0 20px}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.9rem}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);white-space:nowrap}td{font-variant-numeric:tabular-nums}
+.certificate{margin-top:24px;background:white;border:10px solid var(--ink);outline:2px solid var(--orange);outline-offset:-20px;padding:60px 40px;text-align:center}.certificate .cert-name{font-size:2.4rem;font-weight:600;letter-spacing:-.04em;overflow-wrap:anywhere;margin:14px 0}
+@media(max-width:1050px){.badges{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.badges{grid-template-columns:1fr}.certificate{padding:44px 24px}}
+@media print{.certificate{break-inside:avoid;margin:0}.certificate .brand{color:black}}
+#start-check .radio-row label{display:flex;gap:10px;align-items:start;font-size:1rem}#start-check .radio-row label small{font-weight:400}#start-check .radio-row input{margin-top:6px;flex-shrink:0}@media(max-width:560px){#start-check .radio-row label{min-width:100%}}.demo-stage .actions{margin-bottom:14px}
+footer{display:flex;flex-wrap:wrap;gap:8px 22px}footer span{margin-right:auto}footer a{float:none;display:inline-block;margin:0;padding:4px 0}@media(max-width:720px){footer span{width:100%}}
+.preview-banner{margin:0;padding:12px 5%;background:#fbe0d3;color:#5a2313;font-size:.9rem;border-bottom:1px solid #eebfa9}@media print{.preview-banner{display:none}}

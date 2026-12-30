@@ -1,10 +1,11 @@
 {
   "name": "form60",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "test": "node tests/plan.cjs && node --test tests/*.test.mjs",
+    "test": "node tests/plan.cjs && node --test tests/*.test.mjs coach-api/test/*.test.cjs",
     "dev": "node scripts/dev.mjs"
   },
   "dependencies": {

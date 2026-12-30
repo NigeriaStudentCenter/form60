@@ -1,0 +1,665 @@
+{
+ "reviewed": "2026-12-30",
+ "method": "6 to 12 frames sampled across each clip in the HeyGen player. Not a qualified exercise review. No new videos generated.",
+ "avatarId": "6b9b1db6b45e4942903e93ed0316590d",
+ "videos": [
+  {
+   "movement": "wall",
+   "id": "0957f13c2c854cbfaf1b84cba7b913ee",
+   "title": "Create a silent exercise-animation TEST clip using the person in",
+   "page": "https://app.heygen.com/videos/0957f13c2c854cbfaf1b84cba7b913ee",
+   "embed": "https://app.heygen.com/embeds/0957f13c2c854cbfaf1b84cba7b913ee",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "archive only",
+   "previouslyUsedInApp": false,
+   "observation": "Body angle far too steep for a beginner wall push-up.",
+   "historicalReview": null,
+   "sourceFilesBeforeMerge": [
+    "web/movement-videos.js"
+   ]
+  },
+  {
+   "movement": "incline",
+   "id": "52f074dd6bb14c14bc478ee5aaa68c6d",
+   "title": "Exercise animation TEST: Incline push-up. Reference image contro",
+   "page": "https://app.heygen.com/videos/52f074dd6bb14c14bc478ee5aaa68c6d",
+   "embed": "https://app.heygen.com/embeds/52f074dd6bb14c14bc478ee5aaa68c6d",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "preview",
+   "previouslyUsedInApp": false,
+   "observation": "Feet stay on the floor, hands on a fixed rail, whole body in frame.",
+   "historicalReview": null,
+   "sourceFilesBeforeMerge": [
+    "web/movement-videos.js"
+   ]
+  },
+  {
+   "movement": "push",
+   "id": "f5a8eebb8ded425ab0ebe2350559d6b7",
+   "title": "Exercise animation TEST: Floor push-up. Reference image controls",
+   "page": "https://app.heygen.com/videos/f5a8eebb8ded425ab0ebe2350559d6b7",
+   "embed": "https://app.heygen.com/embeds/f5a8eebb8ded425ab0ebe2350559d6b7",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "preview",
+   "previouslyUsedInApp": true,
+   "observation": "Movement matches the written cues in sampled frames.",
+   "historicalReview": null,
+   "sourceFilesBeforeMerge": [
+    "web/movement-videos.js"
+   ]
+  },
+  {
+   "movement": "sit",
+   "id": "255987df981a46e49133182cd2fdbccc",
+   "title": "Exercise animation TEST: Sit to stand. Reference image controls",
+   "page": "https://app.heygen.com/videos/255987df981a46e49133182cd2fdbccc",
+   "embed": "https://app.heygen.com/embeds/255987df981a46e49133182cd2fdbccc",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "archive only",
+   "previouslyUsedInApp": false,
+   "observation": "Light chair away from the wall; head cropped when standing.",
+   "historicalReview": null,
+   "sourceFilesBeforeMerge": [
+    "web/movement-videos.js"
+   ]
+  },
+  {
+   "movement": "squat",
+   "id": "60b6dcbf6a78431f9fd3a009eebc6f5e",
+   "title": "Exercise animation TEST: Bodyweight squat. Reference image contr",
+   "page": "https://app.heygen.com/videos/60b6dcbf6a78431f9fd3a009eebc6f5e",
+   "embed": "https://app.heygen.com/embeds/60b6dcbf6a78431f9fd3a009eebc6f5e",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "preview",
+   "previouslyUsedInApp": true,
+   "observation": "Movement matches the written cues in sampled frames.",
+   "historicalReview": null,
+   "sourceFilesBeforeMerge": [
+    "web/movement-videos.js"
+   ]
+  },
+  {
+   "movement": "slowSquat",
+   "id": "58dd9ea97db84d36a1d86bf9efb516cf",
+   "title": "Exercise animation TEST: Controlled squat. Reference image contr",
+   "page": "https://app.heygen.com/videos/58dd9ea97db84d36a1d86bf9efb516cf",
+   "embed": "https://app.heygen.com/embeds/58dd9ea97db84d36a1d86bf9efb516cf",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "preview",
+   "previouslyUsedInApp": true,
+   "observation": "Movement matches the written cues in sampled frames.",
+   "historicalReview": null,
+   "sourceFilesBeforeMerge": [
+    "web/movement-videos.js"
+   ]
+  },
+  {
+   "movement": "bridge",
+   "id": "ef17ee16827740699c7ab07b02e47cf1",
+   "title": "Exercise animation TEST: Glute bridge. Reference image controls",
+   "page": "https://app.heygen.com/videos/ef17ee16827740699c7ab07b02e47cf1",
+   "embed": "https://app.heygen.com/embeds/ef17ee16827740699c7ab07b02e47cf1",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "preview",
+   "previouslyUsedInApp": true,
+   "observation": "Movement matches the written cues in sampled frames.",
+   "historicalReview": null,
+   "sourceFilesBeforeMerge": [
+    "web/movement-videos.js"
+   ]
+  },
+  {
+   "movement": "bird",
+   "id": "c83518efbe634a3184090b4b102aa984",
+   "title": "Exercise animation TEST: Bird dog. Reference image controls the",
+   "page": "https://app.heygen.com/videos/c83518efbe634a3184090b4b102aa984",
+   "embed": "https://app.heygen.com/embeds/c83518efbe634a3184090b4b102aa984",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "archive only",
+   "previouslyUsedInApp": false,
+   "observation": "Arm and leg move separately; thumbs-up gesture.",
+   "historicalReview": null,
+   "sourceFilesBeforeMerge": [
+    "web/movement-videos.js"
+   ]
+  },
+  {
+   "movement": "dead",
+   "id": "9a6f02bfcc514bc6b6abec17fb92ad19",
+   "title": "Exercise animation TEST: Heel slide. Reference image controls th",
+   "page": "https://app.heygen.com/videos/9a6f02bfcc514bc6b6abec17fb92ad19",
+   "embed": "https://app.heygen.com/embeds/9a6f02bfcc514bc6b6abec17fb92ad19",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "archive only",
+   "previouslyUsedInApp": false,
+   "observation": "Generation fault: two bodies merged.",
+   "historicalReview": null,
+   "sourceFilesBeforeMerge": [
+    "web/movement-videos.js"
+   ]
+  },
+  {
+   "movement": "calf",
+   "id": "2256500131c64238ba9afe94c4be536e",
+   "title": "Exercise animation TEST: Supported calf raise. Reference image c",
+   "page": "https://app.heygen.com/videos/2256500131c64238ba9afe94c4be536e",
+   "embed": "https://app.heygen.com/embeds/2256500131c64238ba9afe94c4be536e",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "archive only",
+   "previouslyUsedInApp": false,
+   "observation": "Knees bend and body leans away.",
+   "historicalReview": null,
+   "sourceFilesBeforeMerge": [
+    "web/movement-videos.js"
+   ]
+  },
+  {
+   "movement": "w",
+   "id": "76739ce7464b45b88d0beb18b206ad66",
+   "title": "Exercise animation TEST: Standing W squeeze. Reference image con",
+   "page": "https://app.heygen.com/videos/76739ce7464b45b88d0beb18b206ad66",
+   "embed": "https://app.heygen.com/embeds/76739ce7464b45b88d0beb18b206ad66",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "archive only",
+   "previouslyUsedInApp": false,
+   "observation": "Arms stay low; not a W position.",
+   "historicalReview": null,
+   "sourceFilesBeforeMerge": [
+    "web/movement-videos.js"
+   ]
+  },
+  {
+   "movement": "row",
+   "id": "678a61686b3b451a8929f2c86ddf2c93",
+   "title": "Exercise animation TEST: Seated band row. Reference image contro",
+   "page": "https://app.heygen.com/videos/678a61686b3b451a8929f2c86ddf2c93",
+   "embed": "https://app.heygen.com/embeds/678a61686b3b451a8929f2c86ddf2c93",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "preview",
+   "previouslyUsedInApp": true,
+   "observation": "Movement matches the written cues in sampled frames.",
+   "historicalReview": null,
+   "sourceFilesBeforeMerge": [
+    "web/movement-videos.js"
+   ]
+  },
+  {
+   "movement": "kneePush",
+   "id": "1edbdfb4b1b24116bd0e375d7b342d44",
+   "title": "FORM60 Build your strength: Bent-knee push-up. AI movement TEST",
+   "page": "https://app.heygen.com/videos/1edbdfb4b1b24116bd0e375d7b342d44",
+   "embed": "https://app.heygen.com/embeds/1edbdfb4b1b24116bd0e375d7b342d44",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "restricted preview",
+   "previouslyUsedInApp": false,
+   "observation": "Good lower position; hips fold at the top.",
+   "historicalReview": null,
+   "sourceFilesBeforeMerge": [
+    "web/strength-videos.js"
+   ]
+  },
+  {
+   "movement": "singleBridge",
+   "id": "d5336ddd7b5b41358451290271bdffc5",
+   "title": "FORM60 Build your strength: Single-leg glute bridge. AI movement",
+   "page": "https://app.heygen.com/videos/d5336ddd7b5b41358451290271bdffc5",
+   "embed": "https://app.heygen.com/embeds/d5336ddd7b5b41358451290271bdffc5",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "preview",
+   "previouslyUsedInApp": true,
+   "observation": "Movement matches the written cues in sampled frames.",
+   "historicalReview": null,
+   "sourceFilesBeforeMerge": [
+    "web/strength-videos.js"
+   ]
+  },
+  {
+   "movement": "sidePlank",
+   "id": "a4df5138220847c29811f82fd3f2e532",
+   "title": "FORM60 Build your strength: Bent-knee side plank. AI movement TE",
+   "page": "https://app.heygen.com/videos/a4df5138220847c29811f82fd3f2e532",
+   "embed": "https://app.heygen.com/embeds/a4df5138220847c29811f82fd3f2e532",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "archive only",
+   "previouslyUsedInApp": false,
+   "observation": "Top leg and arm positions shift during the lift.",
+   "historicalReview": null,
+   "sourceFilesBeforeMerge": [
+    "web/strength-videos.js"
+   ]
+  },
+  {
+   "movement": "deadBug",
+   "id": "0c6de4911d8c4e3a9fdc54d17d48d251",
+   "title": "FORM60 Build your strength: Dead bug. AI movement TEST preview.",
+   "page": "https://app.heygen.com/videos/0c6de4911d8c4e3a9fdc54d17d48d251",
+   "embed": "https://app.heygen.com/embeds/0c6de4911d8c4e3a9fdc54d17d48d251",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "archive only",
+   "previouslyUsedInApp": false,
+   "observation": "Generation fault: extra limbs and a second head.",
+   "historicalReview": null,
+   "sourceFilesBeforeMerge": [
+    "web/strength-videos.js"
+   ]
+  },
+  {
+   "movement": "bandStandingRow",
+   "id": "ba1b74ea28884225a6411c2a69870fac",
+   "title": "FORM60 Build your strength: Standing band row. AI movement TEST",
+   "page": "https://app.heygen.com/videos/ba1b74ea28884225a6411c2a69870fac",
+   "embed": "https://app.heygen.com/embeds/ba1b74ea28884225a6411c2a69870fac",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "preview",
+   "previouslyUsedInApp": true,
+   "observation": "Movement matches the written cues in sampled frames.",
+   "historicalReview": null,
+   "sourceFilesBeforeMerge": [
+    "web/strength-videos.js"
+   ]
+  },
+  {
+   "movement": "recovery2",
+   "id": "d9e34794bd8b407d92c0042a522e3734",
+   "title": "Create a 15-second Day 2 recovery-day visual showcase for FORM60",
+   "page": "https://app.heygen.com/videos/d9e34794bd8b407d92c0042a522e3734",
+   "embed": "https://app.heygen.com/embeds/d9e34794bd8b407d92c0042a522e3734",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "preview",
+   "previouslyUsedInApp": true,
+   "observation": "Movement matches the written cues in sampled frames.",
+   "historicalReview": null,
+   "sourceFilesBeforeMerge": [
+    "web/strength-videos.js"
+   ]
+  },
+  {
+   "movement": "split",
+   "id": "3ad8cb78ac7048b18419ec3df5cc8f45",
+   "title": "Omo from the identity reference performs one shallow supported s",
+   "page": "https://app.heygen.com/videos/3ad8cb78ac7048b18419ec3df5cc8f45",
+   "embed": "https://app.heygen.com/embeds/3ad8cb78ac7048b18419ec3df5cc8f45",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "preview",
+   "previouslyUsedInApp": false,
+   "observation": "Feet fixed, support held, whole body visible; lowers deeper than a beginner needs.",
+   "historicalReview": null,
+   "sourceFilesBeforeMerge": [
+    "web/strength-videos.js"
+   ]
+  },
+  {
+   "movement": "incline",
+   "id": "06cf526f796a45be95355f3c892f6bc9",
+   "title": "Silent realistic 6-second Omo exercise preview. Reference image",
+   "page": "https://app.heygen.com/videos/06cf526f796a45be95355f3c892f6bc9",
+   "embed": "https://app.heygen.com/embeds/06cf526f796a45be95355f3c892f6bc9",
+   "durationSeconds": 6.6,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "archive only",
+   "previouslyUsedInApp": true,
+   "observation": "Feet raised on a worktop instead of the floor.",
+   "historicalReview": "needs_correction",
+   "sourceFilesBeforeMerge": [
+    "web/restored-videos.js",
+    "video-repair-round3.json"
+   ]
+  },
+  {
+   "movement": "sit",
+   "id": "a76435996966401b9ca4b9fc74322273",
+   "title": "Silent realistic 6-second Omo exercise preview. Reference image",
+   "page": "https://app.heygen.com/videos/a76435996966401b9ca4b9fc74322273",
+   "embed": "https://app.heygen.com/embeds/a76435996966401b9ca4b9fc74322273",
+   "durationSeconds": 6.6,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "archive only",
+   "previouslyUsedInApp": true,
+   "observation": "Chair away from the wall; head cropped when standing.",
+   "historicalReview": "needs_correction",
+   "sourceFilesBeforeMerge": [
+    "web/restored-videos.js",
+    "video-repair-round3.json"
+   ]
+  },
+  {
+   "movement": "bird",
+   "id": "45f69e49b2b048bfa65a67f6254eab68",
+   "title": "Silent realistic 6-second Omo exercise preview. Reference image",
+   "page": "https://app.heygen.com/videos/45f69e49b2b048bfa65a67f6254eab68",
+   "embed": "https://app.heygen.com/embeds/45f69e49b2b048bfa65a67f6254eab68",
+   "durationSeconds": 6.6,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "archive only",
+   "previouslyUsedInApp": true,
+   "observation": "Limbs leave the frame; leg-only motion.",
+   "historicalReview": "needs_correction",
+   "sourceFilesBeforeMerge": [
+    "web/restored-videos.js",
+    "video-repair-round3.json"
+   ]
+  },
+  {
+   "movement": "calf",
+   "id": "d12a577d80474ad586d92f9fabeee569",
+   "title": "Silent realistic 6-second Omo exercise preview. Reference image",
+   "page": "https://app.heygen.com/videos/d12a577d80474ad586d92f9fabeee569",
+   "embed": "https://app.heygen.com/embeds/d12a577d80474ad586d92f9fabeee569",
+   "durationSeconds": 6.6,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "restricted preview",
+   "previouslyUsedInApp": true,
+   "observation": "Whole body and fixed rail visible; knees bend in places.",
+   "historicalReview": "needs_correction",
+   "sourceFilesBeforeMerge": [
+    "web/restored-videos.js",
+    "video-repair-round3.json"
+   ]
+  },
+  {
+   "movement": "kneePush",
+   "id": "9f7a74d2cfab4a768088fcb5e92841af",
+   "title": "Silent realistic 6-second Omo exercise preview. Reference image",
+   "page": "https://app.heygen.com/videos/9f7a74d2cfab4a768088fcb5e92841af",
+   "embed": "https://app.heygen.com/embeds/9f7a74d2cfab4a768088fcb5e92841af",
+   "durationSeconds": 6.6,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "archive only",
+   "previouslyUsedInApp": true,
+   "observation": "Hips fold to an all-fours position.",
+   "historicalReview": "needs_correction",
+   "sourceFilesBeforeMerge": [
+    "web/restored-videos.js",
+    "video-repair-round3.json"
+   ]
+  },
+  {
+   "movement": "sidePlank",
+   "id": "dd15729b79bd4958b2193ed8ee5c7cf2",
+   "title": "Silent realistic 6-second Omo exercise preview. Reference image",
+   "page": "https://app.heygen.com/videos/dd15729b79bd4958b2193ed8ee5c7cf2",
+   "embed": "https://app.heygen.com/embeds/dd15729b79bd4958b2193ed8ee5c7cf2",
+   "durationSeconds": 6.6,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "preview",
+   "previouslyUsedInApp": true,
+   "observation": "Steady hold; hips lift too high at the end.",
+   "historicalReview": "sampled_frames_pass",
+   "sourceFilesBeforeMerge": [
+    "web/restored-videos.js",
+    "web/video-review.js",
+    "video-repair-round3.json"
+   ]
+  },
+  {
+   "movement": "deadBug",
+   "id": "ddee8b4937aa4f8da7ea5be8cd785fdf",
+   "title": "Silent realistic 6-second Omo exercise preview. Reference image",
+   "page": "https://app.heygen.com/videos/ddee8b4937aa4f8da7ea5be8cd785fdf",
+   "embed": "https://app.heygen.com/embeds/ddee8b4937aa4f8da7ea5be8cd785fdf",
+   "durationSeconds": 6.6,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "archive only",
+   "previouslyUsedInApp": true,
+   "observation": "Feet start on the floor; limbs not coordinated.",
+   "historicalReview": "needs_correction",
+   "sourceFilesBeforeMerge": [
+    "web/restored-videos.js",
+    "video-repair-round3.json"
+   ]
+  },
+  {
+   "movement": "split",
+   "id": "6e296aad26b54a7b85d151b16dcda2a2",
+   "title": "Silent realistic 6-second Omo exercise preview. Reference image",
+   "page": "https://app.heygen.com/videos/6e296aad26b54a7b85d151b16dcda2a2",
+   "embed": "https://app.heygen.com/embeds/6e296aad26b54a7b85d151b16dcda2a2",
+   "durationSeconds": 6.6,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "archive only",
+   "previouslyUsedInApp": true,
+   "observation": "Head cropped; depth varies.",
+   "historicalReview": "needs_correction",
+   "sourceFilesBeforeMerge": [
+    "web/restored-videos.js",
+    "video-repair-round3.json"
+   ]
+  },
+  {
+   "movement": "dead",
+   "id": "765d8286fbe74ab38ffe68b02f4a3d69",
+   "title": "Create a silent exercise preview, 15 seconds, one continuous fix",
+   "page": "https://app.heygen.com/videos/765d8286fbe74ab38ffe68b02f4a3d69",
+   "embed": "https://app.heygen.com/embeds/765d8286fbe74ab38ffe68b02f4a3d69",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "preview",
+   "previouslyUsedInApp": true,
+   "observation": "Correct movement; foot reaches the edge of the frame.",
+   "historicalReview": "sampled_frames_pass",
+   "sourceFilesBeforeMerge": [
+    "web/video-review.js",
+    "video-repair-ledger.json"
+   ]
+  },
+  {
+   "movement": "w",
+   "id": "4292dd23bb524b62b32e6e50fd9ec9f5",
+   "title": "Create a silent exercise preview, 15 seconds, one continuous fix",
+   "page": "https://app.heygen.com/videos/4292dd23bb524b62b32e6e50fd9ec9f5",
+   "embed": "https://app.heygen.com/embeds/4292dd23bb524b62b32e6e50fd9ec9f5",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "preview",
+   "previouslyUsedInApp": true,
+   "observation": "Correct arm position; lower legs out of frame.",
+   "historicalReview": "sampled_frames_pass",
+   "sourceFilesBeforeMerge": [
+    "web/video-review.js",
+    "video-repair-ledger.json"
+   ]
+  },
+  {
+   "movement": "wall",
+   "id": "2623ca1b153f4aff82af4aab1574e99b",
+   "title": "Create a silent exercise preview, 15 seconds, one continuous fix",
+   "page": "https://app.heygen.com/videos/2623ca1b153f4aff82af4aab1574e99b",
+   "embed": "https://app.heygen.com/embeds/2623ca1b153f4aff82af4aab1574e99b",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "preview",
+   "previouslyUsedInApp": true,
+   "observation": "Upright, controlled, whole body in frame.",
+   "historicalReview": "sampled_frames_pass",
+   "sourceFilesBeforeMerge": [
+    "web/video-review.js",
+    "video-repair-ledger.json"
+   ]
+  },
+  {
+   "movement": "incline",
+   "id": "9b5d3d9a94514df59c72d85a04f3586a",
+   "title": "Create a silent exercise preview, 15 seconds, one continuous fix",
+   "page": "https://app.heygen.com/videos/9b5d3d9a94514df59c72d85a04f3586a",
+   "embed": "https://app.heygen.com/embeds/9b5d3d9a94514df59c72d85a04f3586a",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "archive only",
+   "previouslyUsedInApp": false,
+   "observation": "Support is a small free-standing frame; feet out of frame.",
+   "historicalReview": "needs_correction",
+   "sourceFilesBeforeMerge": [
+    "video-repair-ledger.json"
+   ]
+  },
+  {
+   "movement": "sit",
+   "id": "ef4d3e41fbab4530926512ff7dc314f4",
+   "title": "Create a silent exercise preview, 15 seconds, one continuous fix",
+   "page": "https://app.heygen.com/videos/ef4d3e41fbab4530926512ff7dc314f4",
+   "embed": "https://app.heygen.com/embeds/ef4d3e41fbab4530926512ff7dc314f4",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "preview",
+   "previouslyUsedInApp": false,
+   "observation": "Chair against the wall as instructed; head cropped when standing.",
+   "historicalReview": "needs_correction",
+   "sourceFilesBeforeMerge": [
+    "video-repair-ledger.json"
+   ]
+  },
+  {
+   "movement": "bird",
+   "id": "02803285c0144764ba11623908bb7e5c",
+   "title": "Create a silent exercise preview, 15 seconds, one continuous fix",
+   "page": "https://app.heygen.com/videos/02803285c0144764ba11623908bb7e5c",
+   "embed": "https://app.heygen.com/embeds/02803285c0144764ba11623908bb7e5c",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "restricted preview",
+   "previouslyUsedInApp": false,
+   "observation": "Two full opposite-limb reaches, then a leg-only lift.",
+   "historicalReview": "needs_correction",
+   "sourceFilesBeforeMerge": [
+    "video-repair-ledger.json"
+   ]
+  },
+  {
+   "movement": "calf",
+   "id": "f914a81151344c388d34f219c60e18f0",
+   "title": "Create a silent exercise preview, 15 seconds, one continuous fix",
+   "page": "https://app.heygen.com/videos/f914a81151344c388d34f219c60e18f0",
+   "embed": "https://app.heygen.com/embeds/f914a81151344c388d34f219c60e18f0",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "archive only",
+   "previouslyUsedInApp": false,
+   "observation": "Turns round and changes support mid-clip.",
+   "historicalReview": "needs_correction",
+   "sourceFilesBeforeMerge": [
+    "video-repair-ledger.json"
+   ]
+  },
+  {
+   "movement": "kneePush",
+   "id": "53ff59db68154ed68d83e1973accc413",
+   "title": "Create a silent exercise preview, 15 seconds, one continuous fix",
+   "page": "https://app.heygen.com/videos/53ff59db68154ed68d83e1973accc413",
+   "embed": "https://app.heygen.com/embeds/53ff59db68154ed68d83e1973accc413",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "archive only",
+   "previouslyUsedInApp": false,
+   "observation": "Very small range; hips stay folded.",
+   "historicalReview": "needs_correction",
+   "sourceFilesBeforeMerge": [
+    "video-repair-ledger.json"
+   ]
+  },
+  {
+   "movement": "sidePlank",
+   "id": "72d12c3cd7234e36ab53587b76291ab0",
+   "title": "Create a silent exercise preview, 15 seconds, one continuous fix",
+   "page": "https://app.heygen.com/videos/72d12c3cd7234e36ab53587b76291ab0",
+   "embed": "https://app.heygen.com/embeds/72d12c3cd7234e36ab53587b76291ab0",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "archive only",
+   "previouslyUsedInApp": false,
+   "observation": "Supported on a straight arm, not the forearm.",
+   "historicalReview": "needs_correction",
+   "sourceFilesBeforeMerge": [
+    "video-repair-ledger.json"
+   ]
+  },
+  {
+   "movement": "deadBug",
+   "id": "8a3c41554b7242c9b8b27b045d440580",
+   "title": "Create a silent exercise preview, 15 seconds, one continuous fix",
+   "page": "https://app.heygen.com/videos/8a3c41554b7242c9b8b27b045d440580",
+   "embed": "https://app.heygen.com/embeds/8a3c41554b7242c9b8b27b045d440580",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "restricted preview",
+   "previouslyUsedInApp": false,
+   "observation": "Correct lifted start; opposite-limb timing is not consistent.",
+   "historicalReview": "needs_correction",
+   "sourceFilesBeforeMerge": [
+    "video-repair-ledger.json"
+   ]
+  },
+  {
+   "movement": "split",
+   "id": "1110a2d8ce814f36b1de9bde0eb3610e",
+   "title": "Create a silent exercise preview, 15 seconds, one continuous fix",
+   "page": "https://app.heygen.com/videos/1110a2d8ce814f36b1de9bde0eb3610e",
+   "embed": "https://app.heygen.com/embeds/1110a2d8ce814f36b1de9bde0eb3610e",
+   "durationSeconds": 15.1,
+   "online": "2026-12-30",
+   "masterDownloaded": false,
+   "status": "archive only",
+   "previouslyUsedInApp": false,
+   "observation": "Leans a long way forward onto the rail.",
+   "historicalReview": "needs_correction",
+   "sourceFilesBeforeMerge": [
+    "video-repair-ledger.json"
+   ]
+  }
+ ]
+}

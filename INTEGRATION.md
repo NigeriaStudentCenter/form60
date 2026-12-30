@@ -28,3 +28,10 @@ Sources: https://developers.google.com/edge/mediapipe/solutions/vision/pose_land
 
 ## Verification completed
 Programme tests and9coaching/pose unit tests pass. Browser QA checked the consent gate and320px/390px layouts without horizontal overflow. The MediaPipe model loaded after switching to a classic worker. This cloud browser lacks worker WebGL2 support; real frame inference and camera accuracy could not be validated here. The app now detects that condition before requesting a camera and explains manual alternatives. Live provider calls were tested with mocked responses only because credentials are not configured.
+
+
+## Version 2 notes
+- /api/chat and /api/avatar/token return 403 when `audience` is `youth`. Age is self-declared, so do not treat this as verified age control.
+- /api/chat accepts an optional `context` (day, push, legs, band). Only checked whole numbers and a true/false value reach the prompt.
+- The pose engine loaded successfully in the desktop app browser on 30 December 2026. Counting accuracy with real people is still untested.
+- Old direct `resource2.heygen.ai` file links return 403 because they need a temporary signature. Use `https://app.heygen.com/embeds/<id>`.

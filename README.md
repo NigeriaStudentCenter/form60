@@ -1,5 +1,22 @@
 # FORM / 60
-Mobile-first calisthenics web app for generally healthy adult beginners.
+Mobile-first bodyweight training web app with two pathways: FORM60 Youth (13–17, with a parent or guardian) and FORM60 Young Adults (18 and over).
+
+## Version 2 (30 December 2026)
+- Start check: age group, guardian agreement for under-18s, readiness questions, beginner or intermediate level. Under-13s cannot start.
+- Youth programme with four new movements (balance, march, side step, bear hold), at most two sets, and play ideas on recovery days.
+- One OMO library (`web/omo-library.js`) using HeyGen embeds. All 38 clips are recorded in `omo-recovery-manifest.json`.
+- Suggested next step (rules, not AI), achievements, printable certificates, ongoing plan after Day 60, new rounds.
+- Encrypted file to move progress between devices. This is not cloud sync.
+- School page: learners hand over an activity-only summary; nothing is uploaded.
+- Installable web app with offline pages. OMO clips and camera analysis need a connection.
+- Under-18s cannot use live AI chat or the talking avatar. The browser sends the age group and the server refuses youth requests; ages are self-declared.
+
+## Still needed before public launch
+- Qualified review of both programmes and all OMO clips.
+- HeyGen master files: sign in to HeyGen and download the originals. The app depends on HeyGen until then.
+- OPENAI_API_KEY and LiveAvatar settings on the host, then a live test.
+- Camera testing with real people on real phones.
+- Accounts, cloud sync, school licences and payments are not built. They need a database, a sign-in system and price decisions.
 
 ## Run
 Run npm install, npm run build, then npm run dev -- --port 4173.
@@ -27,4 +44,4 @@ Use Node.js 22 and `npm ci`, then `npm test` and `npm run build`. Local preview 
 
 Never commit `.env` or `.env.local`. `.env.example` contains empty placeholders only. Configure provider keys in the production host's secret settings.
 
-All 19 Omo previews are present through external HeyGen video references. Seven have known movement errors disclosed in the app. These are not professionally validated technique demonstrations.
+Nineteen OMO clips are used: fifteen as previews and four with a visible mistake that the app explains. None is a professionally validated demonstration.

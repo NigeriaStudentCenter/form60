@@ -4,7 +4,7 @@ import vm from 'node:vm';
 import {readFileSync} from 'node:fs';
 const context=vm.createContext({localStorage:{getItem:()=>null},setInterval:()=>{}});
 vm.runInContext(readFileSync('web/data.js','utf8'),context);
-vm.runInContext(readFileSync('web/set-records.js','utf8'),context);
+for(const f of ['omo-library','pathways','set-records','planner','milestones'])vm.runInContext(readFileSync('web/'+f+'.js','utf8'),context);
 vm.runInContext(readFileSync('web/app.js','utf8').split("document.addEventListener('visibilitychange'")[0],context);
 test('journal notes survive backup validation, are bounded and escaped',()=>{
  const result=vm.runInContext(`(()=>{const raw={...initial(),logs:{1:{type:'strength',date:'2026-10-28T10:00:00Z',sets:10,note:'<img src=x onerror=alert(1)>'}}};state=valid(raw);return {note:state.logs[1].note,html:progress(),bounded:valid({...raw,logs:{1:{...raw.logs[1],note:'x'.repeat(600)}}}).logs[1].note.length};})()`,context);
