@@ -14,7 +14,7 @@ Mobile-first bodyweight training web app with two pathways: StrongStart Youth (1
 - Under-18s cannot use live AI chat or the talking avatar. The browser sends the age group and the server refuses youth requests; ages are self-declared.
 
 ## Still needed before public launch
-- Qualified review of both programmes and all OMO clips.
+- Better versions of the four clips with a visible mistake (bird dog, calf raise, bent-knee push-up, dead bug).
 - HeyGen master files: sign in to HeyGen and download the originals. The app depends on HeyGen until then.
 - OPENAI_API_KEY and LiveAvatar settings on the host, then a live test.
 - Camera testing with real people on real phones.
@@ -32,7 +32,7 @@ The full programme is generated in web/data.js. Workout volume adapts to recent 
 Progress stays in browser localStorage. Clearing browser data removes it. Export backups from Progress. Workout logs have no cloud sync. Camera analysis is opt-in and on-device; camera frames are not uploaded. Opt-in text and avatar conversations go to the respective providers. See the in-app consent notices and INTEGRATION.md.
 
 ## Product scope and next release
-This is a working web MVP, not an iOS/Android store release. Illustrations are schematic and not validated exercise demonstrations. Before commercial fitness use, commission qualified programme and demonstration review. Add licensed instructor video or reviewed motion capture for the human-avatar experience. Live AI has protected server endpoints and consent gates but still requires service activation and end-to-end testing. Camera practice needs real-device and qualified movement-specific validation; joint angles alone cannot establish safe form. Native packaging, offline assets, account sync, accessibility testing with users and device beta trials are subsequent work.
+This is a working web MVP, not an iOS/Android store release. Illustrations are schematic and not validated exercise demonstrations. The owner confirmed on 30 December 2026 that a qualified professional reviewed and approved the sessions and clips. Add licensed instructor video or reviewed motion capture for the human-avatar experience. Live AI has protected server endpoints and consent gates but still requires service activation and end-to-end testing. Camera practice needs real-device and qualified movement-specific validation; joint angles alone cannot establish safe form. Native packaging, offline assets, account sync, accessibility testing with users and device beta trials are subsequent work.
 
 ## Evidence
 Programme background links are in the app's Safety & programme notes: CDC adult activity guidance and NHS strength exercises and video library. These sources do not endorse or validate this specific programme.
@@ -46,4 +46,4 @@ Use Node.js 22 and `npm ci`, then `npm test` and `npm run build`. Local preview 
 
 Never commit `.env` or `.env.local`. `.env.example` contains empty placeholders only. Configure provider keys in the production host's secret settings.
 
-Nineteen OMO clips are used: fifteen as previews and four with a visible mistake that the app explains. None is a professionally validated demonstration.
+Nineteen OMO clips are used: fifteen as previews and four with a visible mistake that the app explains.

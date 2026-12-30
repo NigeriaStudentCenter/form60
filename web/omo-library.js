@@ -1,6 +1,6 @@
 // One register of the OMO clips used by the app. All 38 recovered clips are in omo-recovery-manifest.json.
 // Clips play through HeyGen's own embed player: direct file links are signed and expire.
-// Visual screening only (sampled frames, 30 December 2026). Not a qualified trainer's review.
+// Sampled frames compared 30 December 2026. The owner reports a qualified professional then reviewed the clips in use.
 const MOVEMENT_VIDEOS={"incline":{"id":"52f074dd6bb14c14bc478ee5aaa68c6d","duration":15},
 "push":{"id":"f5a8eebb8ded425ab0ebe2350559d6b7","duration":15},
 "squat":{"id":"60b6dcbf6a78431f9fd3a009eebc6f5e","duration":15},
