@@ -25,3 +25,5 @@ input[type=text],input[type=password]{background:white;border:1px solid #abb9ad;
 @media print{.certificate{break-inside:avoid;margin:0}.certificate .brand{color:black}}
 #start-check .radio-row label{display:flex;gap:10px;align-items:start;font-size:1rem}#start-check .radio-row label small{font-weight:400}#start-check .radio-row input{margin-top:6px;flex-shrink:0}@media(max-width:560px){#start-check .radio-row label{min-width:100%}}.demo-stage .actions{margin-bottom:14px}
 footer{display:flex;flex-wrap:wrap;gap:8px 22px}footer span{margin-right:auto}footer a{float:none;display:inline-block;margin:0;padding:4px 0}@media(max-width:720px){footer span{width:100%}}
+
+.install-steps{padding-left:22px;margin:12px 0 0}.install-steps li{margin-bottom:10px}[hidden]{display:none!important}
